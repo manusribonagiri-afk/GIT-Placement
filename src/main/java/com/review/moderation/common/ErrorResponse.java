@@ -1,4 +1,4 @@
-package com.review.moderation.common.exceptions;
+package com.review.moderation.common;
 
 import java.time.LocalDateTime;
 import java.util.Map;
